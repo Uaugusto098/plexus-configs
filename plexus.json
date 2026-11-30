@@ -1,4 +1,11 @@
 {
-    "osc":{"ip":"192.168.0.1","porta":"9010"}
-    
+    "osc":{"ip":"192.168.0.1","porta":"9010"},
+    "botoes":[
+        
+        {"nome":"Inicio","endereco":"/1"},
+        {"nome":"Video 1","endereco":"/2"}
+
+
+    ]
+
 }
