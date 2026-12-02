@@ -5,7 +5,13 @@
         {"nome":"Inicio","endereco":"/1"},
         {"nome":"Video 1","endereco":"/2"}
 
+    ],
 
-    ]
+    "cores": {
+  "botao": "#0B0B0B",
+  "botaoPressionado": "#0B0B0B",
+  "texto": "#FFFFFFFF",
+  "borda": "#FFA3006C"
+}
 
 }
