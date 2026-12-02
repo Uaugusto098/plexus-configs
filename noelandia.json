@@ -1,3 +1,17 @@
 {
-    "osc":{"ip":"192.168.0.1","porta":"9010"}
+    "osc":{"ip":"192.168.0.1","porta":"9010"},
+    "botoes":[
+        {"nome":"STANDBY","endereco":"/1"},
+        {"nome":"INICIAR","endereco":"/2"}
+
+    ],
+
+    "cores": {
+  "botao": "#0B0B0B",
+  "botaoPressionado": "#0B0B0B",
+  "texto": "#FFFFFFFF",
+  "borda": "#FFA3006C"
+}
+
+
 }
