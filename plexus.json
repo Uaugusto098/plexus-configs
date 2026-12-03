@@ -2,8 +2,9 @@
     "osc":{"ip":"192.168.0.1","porta":"9010"},
     "botoes":[
         
-        {"nome":"Inicio","endereco":"/1"},
-        {"nome":"Video 1","endereco":"/2"}
+        {"nome":"STANDBY","endereco":"/1"},
+        {"nome":"VIDEOS","endereco":"/2"},
+        {"nome":"PROJETORES","endereco":"/3"}
 
     ],
 
@@ -13,4 +14,5 @@
   "texto": "#FFFFFFFF",
   "borda": "#FFA3006C"
 }
+
 }
