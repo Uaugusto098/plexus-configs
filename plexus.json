@@ -4,9 +4,28 @@
         
         {"nome":"STANDBY","endereco":"/1"},
         {"nome":"DJ SET","endereco":"/2"},
-        {"nome":"ABSTRATOS","endereco":"/3"},
-        {"nome":"NATUREZA","endereco":"/4"},
-        {"nome":"CACHOEIRA","endereco":"/5"}
+        {"nome":"CACHOEIRA","endereco":"/5"},
+
+{"nome":"ABS 01","endereco":"/101","tela":"abstratos"},
+{"nome":"ABS 02","endereco":"/102","tela":"abstratos"},
+{"nome":"ABS 03","endereco":"/103","tela":"abstratos"},
+{"nome":"ABS 04","endereco":"/104","tela":"abstratos"},
+{"nome":"ABS 05","endereco":"/105","tela":"abstratos"},
+{"nome":"ABS 06","endereco":"/106","tela":"abstratos"},
+{"nome":"ABS 07","endereco":"/107","tela":"abstratos"},
+{"nome":"ABS 08","endereco":"/108","tela":"abstratos"},
+{"nome":"ABS 09","endereco":"/109","tela":"abstratos"},
+{"nome":"ABS 10","endereco":"/110","tela":"abstratos"},
+{"nome":"ABS 11","endereco":"/111","tela":"abstratos"},
+{"nome":"ABS 12","endereco":"/112","tela":"abstratos"},
+{"nome":"ABS 13","endereco":"/113","tela":"abstratos"},
+{"nome":"ABS 14","endereco":"/114","tela":"abstratos"},
+{"nome":"ABS 15","endereco":"/115","tela":"abstratos"},
+{"nome":"ABS 16","endereco":"/116","tela":"abstratos"},
+{"nome":"ABS 17","endereco":"/117","tela":"abstratos"},
+{"nome":"ABS 18","endereco":"/118","tela":"abstratos"},
+{"nome":"ABS 19","endereco":"/119","tela":"abstratos"},
+{"nome":"ABS 20","endereco":"/120","tela":"abstratos"}
 
         
        
