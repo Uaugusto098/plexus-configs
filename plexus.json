@@ -3,14 +3,12 @@
     "botoes":[
         
         {"nome":"STANDBY","endereco":"/1"},
-        {"nome":"ABSTRATOS"},
-        {"nome":"DJ SET"},
-        {"nome":"TESTE1","endereco":"/1"},
-        {"nome":"TESTE2"},
-        {"nome":"TESTE3"}
+        {"nome":"DJ SET","endereco":"/2"},
+        {"nome":"ABSTRATOS","endereco":"/3"},
+        {"nome":"NATUREZA","endereco":"/4"}
         
-
-
+       
+    
     ],
 
   "cores": {
