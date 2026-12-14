@@ -2,12 +2,8 @@
     "osc":{"ip":"192.168.0.1","porta":"9010"},
     "botoes":[
         
-        {"nome":"STANDBY","endereco":"/1"},
-        {"nome":"ABSTRATOS"},
-        {"nome":"DJ SET"},
-        {"nome":"TESTE1","endereco":"/1"},
-        {"nome":"TESTE2"},
-        {"nome":"TESTE3"}
+        {"nome":"STANDBY","endereco":"/1"}
+   
         
 
 
