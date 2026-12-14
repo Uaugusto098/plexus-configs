@@ -3,8 +3,13 @@
     "botoes":[
         
         {"nome":"STANDBY","endereco":"/1"},
-        {"nome":"VIDEOS","endereco":"/2"},
-        {"nome":"PROJETORES","endereco":"/3"}
+        {"nome":"ABSTRATOS"},
+        {"nome":"DJ SET"},
+        {"nome":"TESTE1","endereco":"/1"},
+        {"nome":"TESTE2"},
+        {"nome":"TESTE3"}
+        
+
 
     ],
 
