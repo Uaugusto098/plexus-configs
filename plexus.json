@@ -1,5 +1,5 @@
 {
-    "osc":{"ip":"192.168.0.1","porta":"9010"},
+    "osc":{"ip":"192.168.15.6","porta":"8010"},
     "botoes":[
         
         {"nome":"STANDBY","endereco":"/1"},
@@ -16,16 +16,13 @@
 {"nome":"ABS 08","endereco":"/17","tela":"abstratos"},
 {"nome":"ABS 09","endereco":"/18","tela":"abstratos"},
 {"nome":"ABS 10","endereco":"/19","tela":"abstratos"},
-{"nome":"ABS 11","endereco":"/20","tela":"abstratos"},
-{"nome":"ABS 12","endereco":"/21","tela":"abstratos"},
-{"nome":"ABS 13","endereco":"/22","tela":"abstratos"},
-{"nome":"ABS 14","endereco":"/23","tela":"abstratos"},
-{"nome":"ABS 15","endereco":"/24","tela":"abstratos"},
-{"nome":"ABS 16","endereco":"/25","tela":"abstratos"},
-{"nome":"ABS 17","endereco":"/26","tela":"abstratos"},
-{"nome":"ABS 18","endereco":"/27","tela":"abstratos"},
-{"nome":"ABS 19","endereco":"/28","tela":"abstratos"},
-{"nome":"ABS 20","endereco":"/29","tela":"abstratos"}
+{"nome":"ABS 1","endereco":"/20","tela":"natureza"},
+{"nome":"ABS 2","endereco":"/21","tela":"natureza"},
+{"nome":"ABS 3","endereco":"/22","tela":"natureza"},
+{"nome":"ABS 4","endereco":"/23","tela":"natureza"},
+{"nome":"ABS 5","endereco":"/24","tela":"natureza"},
+{"nome":"ABS 6","endereco":"/25","tela":"natureza"}
+
 
         
        
