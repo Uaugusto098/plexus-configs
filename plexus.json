@@ -4,7 +4,7 @@
         
         {"nome":"STANDBY","endereco":"/1"},
         {"nome":"DJ SET","endereco":"/2"},
-        {"nome":"CACHOEIRA","endereco":"/5"},
+        
 
 {"nome":"ABS 01","endereco":"/10","tela":"abstratos"},
 {"nome":"ABS 02","endereco":"/11","tela":"abstratos"},
